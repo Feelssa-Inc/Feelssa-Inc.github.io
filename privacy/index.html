@@ -931,4 +931,130 @@ body{word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antiali
 <style id="fs-qna-nologin">
 .section-type-QnaForm [class*="QnaForm_form-content"] > [class*="TextBanner_wrapper"]:has(> button){display:none !important;}
 </style>
+<style id="fs-calm-simple-override">
+  :root{
+    --fs-yellow:#D8BF8B;
+    --fs-yellow-shade:#CBAE76;
+    --fs-paper:#F7F4EE;
+    --fs-sheet:#FCFAF6;
+    --fs-rule:#D9D2C6;
+    --fs-rule-soft:#EAE4D9;
+    --fs-ink:#2F2B33;
+    --fs-body:#4B4650;
+    --fs-caption:#706A74;
+  }
+  body{
+    background:#F7F4EE !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .fs-head{
+    background:#F7F4EE !important;
+    border-bottom:1px solid #D9D2C6 !important;
+    box-shadow:none !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .fs-head.is-stuck{
+    background:rgba(247,244,238,.92) !important;
+    -webkit-backdrop-filter:saturate(1.05) blur(8px) !important;
+    backdrop-filter:saturate(1.05) blur(8px) !important;
+    box-shadow:0 6px 18px -14px rgba(30,26,36,.48) !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .gnb{
+    gap:28px !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .gnb a{
+    font-weight:600 !important;
+    color:#2F2B33 !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .gnb a::after{
+    height:2px !important;
+    bottom:10px !important;
+    background:#B7A183 !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .btn{
+    border:1px solid #CFC7BA !important;
+    background:#FCFAF6 !important;
+    box-shadow:0 1px 2px rgba(20,16,24,.08) !important;
+    font-weight:600 !important;
+    transition:transform 140ms ease, box-shadow 140ms ease, border-color 140ms ease !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .btn:hover{
+    transform:translateY(-1px) !important;
+    box-shadow:0 4px 12px rgba(20,16,24,.1) !important;
+    border-color:#BFB5A6 !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .btn:active{
+    transform:none !important;
+    box-shadow:0 1px 2px rgba(20,16,24,.08) !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .store .shop,
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .store .shop .awn,
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .store .lbl .ch{
+    animation:none !important;
+  }
+  div[data-block-id="6ac60c8bd9647f570f27eb4d"] .lang-menu{
+    border:1px solid #DDD5C8 !important;
+    box-shadow:0 14px 28px -22px rgba(20,16,24,.35) !important;
+  }
+
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .wongoji{
+    opacity:.55 !important;
+  }
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .body{
+    background:#34313A !important;
+    color:#ECE6DC !important;
+  }
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .nav a,
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .legal a{
+    color:#E9DFCF !important;
+    font-weight:500 !important;
+  }
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .nav a::after,
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .legal a::after{
+    background:rgba(216,191,139,.45) !important;
+    height:2px !important;
+    bottom:8px !important;
+  }
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .chip{
+    border-radius:12px !important;
+    background:#F5F1EA !important;
+  }
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .chip img{
+    animation:none !important;
+  }
+  div[data-block-id="6ac60c8d9b473aa2b2b1be8a"] .info{
+    border-top:1px solid rgba(236,230,220,.2) !important;
+  }
+
+  .fsq-type .fsq-opt{
+    border:1px solid #D0C8BA !important;
+    border-radius:12px !important;
+    background:#FCFAF6 !important;
+    box-shadow:none !important;
+    font-weight:600 !important;
+    transition:background-color 140ms ease, border-color 140ms ease, color 140ms ease !important;
+  }
+  .fsq-type .fsq-opt:hover{
+    transform:none !important;
+    box-shadow:none !important;
+    border-color:#BEB4A3 !important;
+    background:#F6F1E8 !important;
+  }
+  .fsq-type .fsq-opt[aria-checked="true"]{
+    background:#EDE5D8 !important;
+    border-color:#B7AA96 !important;
+    box-shadow:none !important;
+  }
+  .fsq-sel{
+    border-color:#D0C8BA !important;
+    border-radius:12px !important;
+    background-color:#FCFAF6 !important;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{
+      animation-duration:.01ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:.01ms !important;
+    }
+  }
+</style>
 </body></html>
